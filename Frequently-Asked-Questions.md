@@ -1,4 +1,3 @@
-Welcome to the Saunter Engine Wiki!
 # FREQUENTLY ASKED QUESTIONS (F.A.Q)
 Q: How do I run the game?
 A: Later on, i will make a copy of the game that just loads assets from the repository but as of now, the only way to load this is by the following steps,
