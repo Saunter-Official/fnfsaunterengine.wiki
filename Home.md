@@ -1,1 +1,1 @@
-Welcome to the fnfsaunterengine wiki!
+Just a wiki to tell you what to do n shit.
